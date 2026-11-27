@@ -8,11 +8,14 @@ Friday 27 November 2026 World Frontpage: 35 Dated Stories, 8 Regions.
 
 A newspaper front page summing up the world news of Friday 27 November
 2026 in one image: Trump telling Putin to pull back all military aggression
-in Europe, the Gaza and Houthi fronts, Kyiv under fire, North Korea pausing
+in Europe, Israeli strikes killing nine in Gaza, a drone attack in Kuwait
+killing two Italian technicians, Kyiv under fire, North Korea pausing
 rocket supplies to Russia, Thanksgiving travel storms, the Dow erasing a
-1,100 point plunge, gold swinging $3,426 to $3,589, and the Bears stunning
-the Lions 39-35. 35 stories across 8 regions: Middle East, Europe,
-Asia-Pacific, Africa, Americas, Tech, Markets, Sport.
+1,100 point plunge, gold swinging $3,426 to $3,589, the Bears stunning
+the Lions 39-35, and the Eagles stunning the Cowboys 39-38. 35 stories
+across 8 regions: Middle East, Europe, Asia-Pacific, Africa, Americas,
+Tech, Markets, Sport. Revised 27 November 2026: every story re-verified
+against live reporting, stale and wrong items replaced.
 
 ## How it works
 
